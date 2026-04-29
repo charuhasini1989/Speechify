@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.wav
+*.mp3
+*.m4a
+*.ogg
+tmp/
+.streamlit/secrets.toml
